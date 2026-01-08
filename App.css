@@ -1,0 +1,89 @@
+:root {
+  --primary: #61dafb;
+  --dark: #282c34;
+  --light: #f4f4f9;
+  --danger: #ff4d4d;
+}
+
+.app-container {
+  min-height: 100vh;
+  background-color: var(--light);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+h1 {
+  color: var(--dark);
+}
+
+.note-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+input {
+  padding: 12px;
+  width: 300px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--primary);
+}
+
+button {
+  padding: 12px 20px;
+  background-color: var(--dark);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #444;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.note-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.delete-btn {
+  background-color: var(--danger);
+  margin-top: 15px;
+  font-size: 0.8rem;
+}
+
+.delete-btn:hover {
+  background-color: #cc0000;
+}
+
+.empty-msg {
+  text-align: center;
+  grid-column: 1 / -1;
+  color: #888;
+}
